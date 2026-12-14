@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.bamboospear.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "PlayerCritMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
